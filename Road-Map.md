@@ -2,6 +2,7 @@
 
 ## Large Upcoming Objectives
 - Native mobile applications
+- Browser Extension application
 
 ## Proposed Features
 - Global Representative List (Auto suggest when changing representative)
@@ -10,6 +11,7 @@
 - Explore the chain by entering any address or hash to view details
 - ‘Always locked’ wallet feature, where password is required for every transaction
 - Mnemonic Seed support (Key-phrases instead of a seed)
+- Configure the Nano node used for communicating with the network
 
 ## Lower Priority Proposed Features
 - Dark theme for the wallet
