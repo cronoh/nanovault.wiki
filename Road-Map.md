@@ -12,6 +12,7 @@
 - ‘Always locked’ wallet feature, where password is required for every transaction
 - Mnemonic Seed support (Key-phrases instead of a seed)
 - Configure the Nano node used for communicating with the network
+- Offline transaction creation + broadcast raw block information
 
 ## Lower Priority Proposed Features
 - Dark theme for the wallet
