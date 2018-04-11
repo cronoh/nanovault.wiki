@@ -20,3 +20,10 @@
 - Support for ad-hoc private keys of individual accounts (+Exporting of individual accounts)
 - Manage multiple wallets at a time
 - Add paper wallet export option
+
+## Recently Finished Features
+- ~~State block support~~
+- ~~Send in Fiat amounts~~
+- ~~Import/export address book~~
+- ~~Desktop builds load wallet locally~~
+- ~~Re-order address book~~
