@@ -5,7 +5,7 @@
 - Browser Extension application
 
 ## Proposed Features
-- Global Representative List (Auto suggest when changing representative)
+- ~~Global Representative List (Auto suggest when changing representative)~~
 - Automatically update the account details page live (For any account you are viewing)
 - QR Code scanning from the web application using webcam
 - Explore the chain by entering any address or hash to view details
