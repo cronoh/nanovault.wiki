@@ -1,17 +1,13 @@
 # NanoVault Road Map
 
-## Large Upcoming Objectives
-- Native mobile applications
-- Browser Extension application
-
 ## Proposed Features
 - ~~Global Representative List (Auto suggest when changing representative)~~
 - Automatically update the account details page live (For any account you are viewing)
 - QR Code scanning from the web application using webcam
-- Explore the chain by entering any address or hash to view details
+- ~~Explore the chain by entering any address or hash to view details~~
 - ‘Always locked’ wallet feature, where password is required for every transaction
 - ~~Mnemonic Seed support (Key-phrases instead of a seed)~~
-- Configure the Nano node used for communicating with the network
+- ~~Configure the Nano node used for communicating with the network~~
 - Offline transaction creation + broadcast raw block information
 
 ## Lower Priority Proposed Features
